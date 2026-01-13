@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Slider App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Featured Products</h1>
+        
+        <div class="slider-wrapper">
+            <div class="slider-container">
+                <div class="cards-track">
+                    <!-- Card 1 -->
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" alt="Wireless Headphones">
+                            <span class="badge">Hot</span>
+                        </div>
+                        <div class="card-content">
+                            <h2 class="card-title">Wireless Headphones</h2>
+                            <p class="card-description">Premium noise-canceling headphones with 30-hour battery life</p>
+                            <div class="card-footer">
+                                <span class="price">$299</span>
+                                <button class="btn-add">
+                                    <i class="fas fa-shopping-cart"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop" alt="Smart Watch">
+                            <span class="badge">New</span>
+                        </div>
+                        <div class="card-content">
+                            <h2 class="card-title">Smart Watch</h2>
+                            <p class="card-description">Advanced fitness tracking with heart rate monitor and GPS</p>
+                            <div class="card-footer">
+                                <span class="price">$199</span>
+                                <button class="btn-add">
+                                    <i class="fas fa-shopping-cart"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500&h=500&fit=crop" alt="Camera Pro">
+                            <span class="badge">Sale</span>
+                        </div>
+                        <div class="card-content">
+                            <h2 class="card-title">Camera Pro</h2>
+                            <p class="card-description">Professional DSLR with 4K video and advanced autofocus</p>
+                            <div class="card-footer">
+                                <span class="price">$899</span>
+                                <button class="btn-add">
+                                    <i class="fas fa-shopping-cart"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&h=500&fit=crop" alt="Sunglasses">
+                            <span class="badge">Hot</span>
+                        </div>
+                        <div class="card-content">
+                            <h2 class="card-title">Designer Sunglasses</h2>
+                            <p class="card-description">UV protected with stylish frames for all face shapes</p>
+                            <div class="card-footer">
+                                <span class="price">$149</span>
+                                <button class="btn-add">
+                                    <i class="fas fa-shopping-cart"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" alt="Speaker">
+                            <span class="badge">Featured</span>
+                        </div>
+                        <div class="card-content">
+                            <h2 class="card-title">Bluetooth Speaker</h2>
+                            <p class="card-description">Portable speaker with 360° sound and waterproof design</p>
+                            <div class="card-footer">
+                                <span class="price">$79</span>
+                                <button class="btn-add">
+                                    <i class="fas fa-shopping-cart"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop" alt="Tablet">
+                            <span class="badge">New</span>
+                        </div>
+                        <div class="card-content">
+                            <h2 class="card-title">Tablet X Pro</h2>
+                            <p class="card-description">High-performance tablet with stunning 12-inch display</p>
+                            <div class="card-footer">
+                                <span class="price">$599</span>
+                                <button class="btn-add">
+                                    <i class="fas fa-shopping-cart"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <button class="nav-btn prev-btn" aria-label="Previous">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="nav-btn next-btn" aria-label="Next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Dots/Indicators -->
+        <div class="dots-container">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+            <span class="dot" data-slide="3"></span>
+            <span class="dot" data-slide="4"></span>
+            <span class="dot" data-slide="5"></span>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button class="control-btn play-btn" title="Play">
+                <i class="fas fa-play"></i>
+            </button>
+            <button class="control-btn pause-btn active" title="Pause">
+                <i class="fas fa-pause"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
